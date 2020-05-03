@@ -215,7 +215,7 @@ contribution graph は縦が1週間分なので、 7 ドットの字形が必要
 
 調べてみたところ、以下の「美咲フォント」の「美咲ゴシック」が良いのではないかと思いました。
 
-* http://littlelimit.net/misaki.htm
+* https://littlelimit.net/misaki.htm
 
 ポケコン用のフォントとしてデザインされているようですが、これをお借りしようかと。
 
@@ -229,7 +229,7 @@ contribution graph は縦が1週間分なので、 7 ドットの字形が必要
 
 ちなみに、これらのフォントのライセンスを確認したところ、かなり自由度の高い内容になっているようです。作者や関連する方々に感謝します。
 
-* http://littlelimit.net/font.htm
+* https://littlelimit.net/font.htm
 
 ## プログラム作成
 
