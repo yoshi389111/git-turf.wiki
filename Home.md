@@ -1,5 +1,7 @@
 # GitHub の芝生で草文字を描く
 
+* このページは Qiita に投降した [GitHub の芝生で草文字を描く](https://qiita.com/yoshi389111/items/8cdb84100507f0ed168c) の控えです。
+
 ## はじめに
 
 GitHub の contribution graph 、いわゆる芝生で絵や文字を書くという有名な遊びがあります。
